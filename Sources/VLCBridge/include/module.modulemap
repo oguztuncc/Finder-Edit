@@ -1,0 +1,5 @@
+module VLCBridge {
+  umbrella header "VLCBridge.h"
+  export *
+}
+

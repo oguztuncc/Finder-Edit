@@ -1,0 +1,8 @@
+/.build/
+/build/
+/dist/
+/Vendor/VLC/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
